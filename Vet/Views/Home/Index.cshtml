@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANASAYFA</title>
+    <link rel="stylesheet" href="@(Url.Content("~/css/index.css"))" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<header>
+  <div class="container1">
+    <div class="logo">
+      <h1>TUĞÇE VETERİNER</h1>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle">
+      ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
+      <ul>
+        <li><a asp-controller="Home" asp-action="Index">ANASAYFA</a></li>
+        <li><a asp-controller="Home" asp-action="Hakkımızda">HAKKIMIZDA</a></li>
+        <li><a asp-controller="Home" asp-action="Hizmetler">HİZMETLER</a></li>
+        <li><a asp-controller="Home" asp-action="Iletişim">İLETİŞİM</a></li>
+        <li><a asp-controller="Mama" asp-action="Index">ÜRÜNLER</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<body>
+    
+    <div class="slider-container">
+        <div class="slider" id="slider">
+            <img class="slider-image" src="~/img/1111111.png" alt="">
+            <img class="slider-image" src="~/img/222222.jpg" alt="">
+            <img class="slider-image" src="~/img/33333333.jpg" alt="">
+            <img class="slider-image" src="~/img/6666666666.png" alt="">
+            <img class="slider-image" src="~/img/1.png" alt="">
+        </div>
+
+        <div class="buttons">
+            <button class="button left" onclick="prevSlide()">&#10094;</button>
+            <button class="button right" onclick="nextSlide()">&#10095;</button>
+        </div>
+    </div>
+
+    <div class="hakkımızda-container">
+      <div class="hakkimizda-box">
+        <img id="Hakkımızda" src="~/img/8 (1).jpg" alt="Hakkımızda">
+        <div class="text">
+          <h2>HAKKIMIZDA</h2>
+          <p>Tuğçe Veteriner Kliniği olarak, minik dostlarımıza yalnızca tedavi değil, sevgi ve güven dolu bir yaşam sunmayı amaçlıyoruz. Hayvan sağlığına duyduğumuz derin bağlılıkla kurduğumuz kliniğimizde, modern tıbbi ekipmanlarımız ve deneyimli ekibimizle hizmet veriyoruz.</p>
+          <p>Muayeneden cerrahiye, aşılamadan diş bakımına kadar birçok alanda profesyonel çözümler sunarken, her ziyaretçimizi bir aile üyesi gibi görüyoruz. Onların korkularını, heyecanlarını ve sevinçlerini önemsiyor, içtenlikle yanlarında oluyoruz.</p> 
+          <p>Çünkü bizce veterinerlik yalnızca bir meslek değil; sevgi, sorumluluk ve sadakatle yürütülen bir yaşam biçimidir. Minik dostlarınız için güvenilir bir adres arıyorsanız, sizi de kliniğimize bekliyoruz.</p>
+          <button id="hakkımızda-daha-fazla"><a asp-controller="Home" asp-action="Hakkımızda">Daha fazla...</a></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sıkca_sorulan-sorular-container">
+      <h1>SIKÇA SORULAN SORULAR</h1>
+
+      <div class="card-container">
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedimi/köpeğimi ne sıklıkla aşılatmalıyım?</p>
+            </div>
+            <div class="card-back">
+              <p>Yavru dönemde temel aşılar tamamlandıktan sonra yılda bir kez tekrar aşı yapılmalıdır.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>İç-dış parazit uygulaması ne sıklıkla yapılmalı?</p>
+            </div>
+            <div class="card-back">
+              <p>Ayda bir kez dış parazit, 2-3 ayda bir iç parazit uygulaması önerilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kısırlaştırma ne zaman yapılmalı?</p>
+            </div>
+            <div class="card-back">
+              <p>Kediler ve köpekler 6-8 aylık olduklarında, ilk kızgınlıktan önce yapılabilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Evcil hayvanım sürekli kaşınıyor, neden olabilir?
+              </p>
+            </div>
+            <div class="card-back">
+              <p>Parazitler, alerjiler ya da mantar gibi deri sorunları kaşıntıya neden olabilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Köpeğim/kedim aşıdan sonra halsizleşti, normal mi?</p>
+            </div>
+            <div class="card-back">
+              <p>Aşı sonrası hafif halsizlik ve iştahsızlık normaldir; ancak uzun sürerse veterinerinize danışın.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Hayvanım mama yemiyor, ne yapmalıyım?</p>
+            </div>
+            <div class="card-back">
+              <p>Diş sorunları, mide problemleri ya da enfeksiyonlar olabilir. Bir kontrol önerilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedim dışarı çıkmıyor, yine de aşı gerekli mi?</p>
+            </div>
+            <div class="card-back">
+              <p>Evet, çünkü siz fark etmeden dış ortamdan mikroorganizmaları eve taşıyabilirsiniz.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Köpeğimi ne sıklıkla yıkamalıyım?</p>
+            </div>
+            <div class="card-back">
+              <p>Ayda bir kez yeterlidir. Daha sık yıkama cilt dengesini bozabilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Evcil hayvanım için çip taktırmak zorunlu mu?</p>
+            </div>
+            <div class="card-back">
+              <p>Türkiye’de çip uygulaması zorunludur ve kayıt altına alınması gereklidir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedi/köpeklerin dişlerini fırçalamak gerekir mi?</p>
+            </div>
+            <div class="card-back">
+              <p> Evet, ağız sağlığı için haftada birkaç kez diş fırçalama önerilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Tüy dökümünü azaltmak için ne yapabilirim?</p>
+            </div>
+            <div class="card-back">
+              <p>Düzenli tarama ve dengeli beslenme tüy dökümünü azaltır.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Evcil hayvanımı neyle beslemeliyim?</p>
+            </div>
+            <div class="card-back">
+              <p>Yaşına, kilosuna ve sağlık durumuna uygun kaliteli kuru veya yaş mamalar tercih edilmelidir.
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedim/köpeğim sürekli su içiyor, bu normal mi?</p>
+            </div>
+            <div class="card-back">
+              <p> Aşırı su tüketimi diyabet, böbrek hastalığı gibi sorunların belirtisi olabilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedim kumuna gitmiyor, ne yapmalıyım?</p>
+            </div>
+            <div class="card-back">
+              <p>Kum kabının temizliği, stres ya da idrar yolları enfeksiyonu gibi sebepler olabilir.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Aşıları tamamlanmadan dışarı çıkarabilir miyim?</p>
+            </div>
+            <div class="card-back">
+              <p>Hayır. Aşılar tamamlanmadan önce dışarı çıkmak enfeksiyon riskini artırır.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-inner">
+            <div class="card-front">
+              <p>Kedim/köpeğim çok kilo aldı, diyet yapmalı mı?</p>
+            </div>
+            <div class="card-back">
+              <p> Evet. Fazla kilo sağlık sorunlarına yol açar. Veteriner kontrolünde diyet uygulanmalıdır.</p>
+            </div>
+          </div>
+        </div>
+    
+        
+
+    </div>
+
+    
+       
+      
+                
+    
+
+     <script src="@(Url.Content("~/js/script.js"))"></script>
+
+</body>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section social">
+      <h3>SOSYAL MEDYA</h3>
+      <ul class="social-icons">
+        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+        <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-section info">
+      <h4>TUĞÇE VETERİNER KLİNİĞİ</h4>
+      <p>Adres: Akmaz Sok. No:45T Büyükçekmece / İstanbul</p>
+      <p>Tel: +90 123 456 7890</p>
+      <p>E-posta: tugcevet@gmail.com</p>
+      <p>Web: www.tugceveterinerklinik.com</p>
+    </div>
+
+    <div class="footer-section hours">
+      <h4>Çalışma Saatleri</h4>
+      <p>Pazartesi - Cuma</p>
+      <p>09:00 - 18:00</p>
+    </div>
+  </div>
+
+  <div class="footer-links">
+    <a href="#">Çerezler ve Gizlilik</a> |
+    <a href="#">Kullanım Şartları</a> |
+    <a href="#">KVKK</a>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Tuğçe Veteriner Kliniği. Tüm Hakları Saklıdır.</p>
+    <p>Web sitemizde çerez kullanılmaktadır. Devam ederek bunu kabul etmiş sayılırsınız.</p>
+  </div>
+
+
+    <button id="scrollToTop" onclick="scrollToTop()">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+</footer>
+
+</html>

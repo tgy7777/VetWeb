@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAKKIMIZDA</title>
+    <link rel="stylesheet" href="@(Url.Content("~/css/hakkımızda.css"))" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<header>
+    <div class="container1">
+      <div class="logo">
+        <h1>TUĞÇE VETERİNER</h1>
+      </div>
+  
+      <button class="menu-toggle" id="menuToggle">
+        ☰
+      </button>
+  
+      <nav class="navbar" id="navbar">
+        <ul>
+            <li><a asp-controller="Home" asp-action="Index">ANASAYFA</a></li>
+            <li><a asp-controller="Home" asp-action="Hakkımızda">HAKKIMIZDA</a></li>
+            <li><a asp-controller="Home" asp-action="Hizmetler">HİZMETLER</a></li>
+            <li><a asp-controller="Home" asp-action="Iletişim">İLETİŞİM</a></li>
+            <li><a asp-controller="Mama" asp-action="Index">ÜRÜNLER</a></li>
+        </ul>
+      </nav>
+ 
+    </div>
+  </header>
+
+<body>
+
+    <div class="container-body">
+        <div class="container3">
+            <div id="başlık-body">
+                <h1>HAKKIMIZDA</h1>
+            </div>
+            <div class="right-container3">
+                <div class="right-container3-1">
+
+                    <p>Tuğçe Veteriner Kliniği olarak, minik dostlarımıza yalnızca tedavi değil, sevgi ve güven dolu bir
+                        yaşam sunmayı amaçlıyoruz. Hayvan sağlığına duyduğumuz derin bağlılıkla kurduğumuz kliniğimizde,
+                        modern tıbbi ekipmanlarımız ve deneyimli ekibimizle hizmet veriyoruz.</p>
+
+                    <p>Muayeneden cerrahiye, aşılamadan diş bakımına kadar birçok alanda profesyonel çözümler sunarken, her
+                        ziyaretçimizi bir aile üyesi gibi görüyoruz. Onların korkularını, heyecanlarını ve sevinçlerini
+                        önemsiyor, içtenlikle yanlarında oluyoruz.</p>
+
+                    <p>Çünkü bizce veterinerlik yalnızca bir meslek değil; sevgi, sorumluluk ve sadakatle yürütülen bir
+                        yaşam biçimidir. Minik dostlarınız için güvenilir bir adres arıyorsanız, sizi de kliniğimize
+                        bekliyoruz.</p>
+
+                    <p>Aynı zamanda sadece hastalık anlarında değil, hayvan dostlarımızın yaşam boyu sağlıklı ve mutlu
+                        kalabilmesi için koruyucu hekimliği de ön planda tutuyoruz. Rutin kontroller, beslenme danışmanlığı,
+                        davranışsal gözlemler ve erken teşhis hizmetlerimizle onların yaşam kalitesini sürekli olarak
+                        destekliyoruz.</p>
+
+                    <p>Kliniğimizde tüm canlılara eşit değer veriyor; türü, cinsi ya da yaşı ne olursa olsun her birini
+                        sevgiyle kucaklıyoruz. Gerektiğinde evcil hayvan sahiplerine eğitim ve bilgilendirme yaparak, sadece
+                        tedavi sürecinde değil, günlük yaşamda da doğru bakımın sağlanmasına katkıda bulunuyoruz.
+                    </p>
+                    <p>Ayrıca çağın gerekliliklerini takip ederek sürekli gelişen bir anlayış benimsiyor; hem teknolojik
+                        donanımımızı hem de mesleki bilgilerimizi güncel tutuyoruz. Çünkü biz biliyoruz ki; her can bir
+                        dünyadır ve her dünya özen ister.</p>
+
+                    <p>Tuğçe Veteriner Kliniği, yalnızca bir klinik değil, hayvanlar ve onların aileleri için huzurlu bir
+                        sığınaktır. Burada amaç sadece iyileştirmek değil, kalpten bağ kurmak ve yaşam boyu süren bir
+                        dostluk inşa etmektir.</p>
+                </div>
+
+            </div>
+
+            <div class="left-container3">
+                <div class="left-container3-1">
+                    <img id="Hakkımızda" src="~/img/5.jpg" alt="Hakkımızda">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <script src="@(Url.Content("~/js/script.js"))"></script>
+</body>
+
+<footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section social">
+        <h3>SOSYAL MEDYA</h3>
+        <ul class="social-icons">
+          <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section info">
+        <h4>TUĞÇE VETERİNER KLİNİĞİ</h4>
+        <p>Adres: Akmaz Sok. No:45T Büyükçekmece / İstanbul</p>
+        <p>Tel: +90 123 456 7890</p>
+        <p>E-posta: tugcevet@gmail.com</p>
+        <p>Web: www.tugceveterinerklinik.com</p>
+      </div>
+  
+      <div class="footer-section hours">
+        <h4>Çalışma Saatleri</h4>
+        <p>Pazartesi - Cuma</p>
+        <p>09:00 - 18:00</p>
+      </div>
+    </div>
+  
+    <div class="footer-links">
+      <a href="#">Çerezler ve Gizlilik</a> |
+      <a href="#">Kullanım Şartları</a> |
+      <a href="#">KVKK</a>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>© 2025 Tuğçe Veteriner Kliniği. Tüm Hakları Saklıdır.</p>
+      <p>Web sitemizde çerez kullanılmaktadır. Devam ederek bunu kabul etmiş sayılırsınız.</p>
+    </div>
+  
+  </footer>
+
+</html>

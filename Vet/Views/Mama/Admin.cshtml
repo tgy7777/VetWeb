@@ -1,0 +1,132 @@
+@model IEnumerable<Vet.Models.Mama>
+@{
+    ViewData["Title"] = "Mama Yönetimi";
+}
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script>
+        function enableEdit(id) {
+            document.getElementById("row-view-" + id).style.display = "none";
+            document.getElementById("row-edit-" + id).style.display = "table-row";
+        }
+        function cancelEdit(id) {
+            document.getElementById("row-view-" + id).style.display = "table-row";
+            document.getElementById("row-edit-" + id).style.display = "none";
+        }
+    </script>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Admin Paneli</a>
+
+            <!-- Mobil menü butonu -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Menüyü Aç">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menü içeriği -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a asp-controller="Home" asp-action="Index" class="nav-link">Anasayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a asp-controller="Mama" asp-action="Index" class="btn btn-secondary ms-2">Çıkış</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container">
+        <h2 class="mb-4 text-center">Mama Yönetimi</h2>
+
+        
+        <form asp-action="Create" method="post" class="row g-3 mb-4">
+            <div class="col-md-3">
+                <input type="text" name="Marka" class="form-control" placeholder="Marka" required />
+            </div>
+            <div class="col-md-3">
+                <input type="text" name="HayvanTürü" class="form-control" placeholder="Hayvan Türü" required />
+            </div>
+            <div class="col-md-3">
+                <input type="text" name="YaşAralığı" class="form-control" placeholder="Yaş Aralığı" required />
+            </div>
+            <div class="col-md-2">
+                <input type="number" step="0.01" name="Fiyat" class="form-control" placeholder="Fiyat" required />
+            </div>
+            <div class="col-md-1">
+                <button type="submit" class="btn btn-success w-100">Ekle</button>
+            </div>
+        </form>
+
+        
+        <table class="table table-bordered table-striped">
+            <thead class="table-dark">
+                <tr>
+                    <th>Marka</th>
+                    <th>Hayvan Türü</th>
+                    <th>Yaş Aralığı</th>
+                    <th>Fiyat</th>
+                    <th>İşlemler</th>
+                </tr>
+            </thead>
+            <tbody>
+            @if (Model == null || !Model.Any())
+            {
+                <tr>
+                    <td colspan="5" class="text-center text-warning">
+                        Veritabanında mama kaydı bulunamadı.
+                    </td>
+                </tr>
+            }
+
+            else
+            {
+                @foreach (var mama in Model)
+                {
+                    
+                    <tr id="row-view-@mama.Id">
+                        <td>@mama.Marka</td>
+                        <td>@mama.HayvanTürü</td>
+                        <td>@mama.YaşAralığı</td>
+                        <td>@mama.Fiyat ₺</td>
+                        <td>
+                            <button class="btn btn-sm btn-primary" onclick="enableEdit(@mama.Id)">Düzenle</button>
+                            <a asp-action="Delete" asp-route-id="@mama.Id" class="btn btn-sm btn-danger">Sil</a>
+                        </td>
+                    </tr>
+
+                    
+                    <tr id="row-edit-@mama.Id" style="display:none;">
+                        <form asp-action="Edit" method="post">
+                            <input type="hidden" name="Id" value="@mama.Id" />
+                            <td><input type="text" class="form-control" name="Marka" value="@mama.Marka" required /></td>
+                            <td><input type="text" class="form-control" name="HayvanTürü" value="@mama.HayvanTürü" required /></td>
+                            <td><input type="text" class="form-control" name="YaşAralığı" value="@mama.YaşAralığı" required /></td>
+                            <td><input type="number" class="form-control" name="Fiyat" value="@mama.Fiyat" step="0.01" required /></td>
+                            <td>
+                                <button type="submit" class="btn btn-success btn-sm">Kaydet</button>
+                                <button type="button" class="btn btn-secondary btn-sm" onclick="cancelEdit(@mama.Id)">İptal</button>
+                            </td>
+                        </form>
+                    </tr>
+                }
+            }
+            </tbody>
+
+        </table>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

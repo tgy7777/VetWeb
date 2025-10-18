@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HİZMETLER</title>
+    <link rel="stylesheet" href="@(Url.Content("~/css/hizmetler.css"))" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+
+<header>
+    <div class="container1">
+      <div class="logo">
+        <h1>TUĞÇE VETERİNER</h1>
+      </div>
+  
+      <button class="menu-toggle" id="menuToggle">
+        ☰
+      </button>
+  
+      <nav class="navbar" id="navbar">
+        <ul>
+          <li><a asp-controller="Home" asp-action="Index">ANASAYFA</a></li>
+          <li><a asp-controller="Home" asp-action="Hakkımızda">HAKKIMIZDA</a></li>
+          <li><a asp-controller="Home" asp-action="Hizmetler">HİZMETLER</a></li>
+          <li><a asp-controller="Home" asp-action="Iletişim">İLETİŞİM</a></li>
+          <li><a asp-controller="Mama" asp-action="Index">ÜRÜNLER</a></li>
+        </ul>
+      </nav>
+  
+    </div>
+  </header>
+
+<body>
+    <section class="services-section">
+        <h2 class="section-title">HİZMETLERİMİZ</h2>
+        <div class="services-container">
+            <div class="service-card">
+                <i class="fa-solid fa-stethoscope"></i>
+                <h3>Genel Muayene</h3>
+                <p>Evcil hayvanlarınızın genel sağlık kontrollerini yapıyoruz.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-syringe"></i>
+                <h3>Aşılama</h3>
+                <p>Hayvanlarınızın sağlığını korumak için gerekli aşıları uyguluyoruz.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-paw"></i>
+                <h3>Pet Bakımı</h3>
+                <p>Evcil hayvanlarınız için tımar ve bakım hizmetleri sunuyoruz.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-heartbeat"></i>
+                <h3>Acil Servis</h3>
+                <p>7/24 acil durumlarda yanınızdayız.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-baby"></i>
+                <h3>Doğum</h3>
+                <p>Evcil hayvanlarınızın doğum süreçlerinde yanınızdayız.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-wave-square"></i>
+                <h3>Ultrason</h3>
+                <p>Modern ultrason cihazlarımızla detaylı görüntüleme hizmeti sunuyoruz.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-tooth"></i>
+                <h3>Diş Sağlığı</h3>
+                <p>Evcil hayvanlarınızın ağız ve diş sağlığı için profesyonel hizmet.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-ambulance"></i>
+                <h3>Pet Ambulans</h3>
+                <p>Acil durumlarda evcil hayvanlarınız için ambulans hizmeti.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-scissors"></i>
+                <h3>Pet Kuaför</h3>
+                <p>Evcil hayvanlarınız için tımar ve kuaför hizmetleri.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-procedures"></i>
+                <h3>Yoğun Bakım</h3>
+                <p>Kritik durumdaki hayvanlarınız için yoğun bakım hizmeti.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-venus-mars"></i>
+                <h3>Kısırlaştırma</h3>
+                <p>Evcil hayvanlarınız için güvenli kısırlaştırma operasyonları.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa-solid fa-hotel"></i>
+                <h3>Pet Hotel</h3>
+                <p>Evcil hayvanlarınız için güvenli ve konforlu konaklama hizmeti sunuyoruz.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="@(Url.Content("~/js/script.js"))"></script>
+</body>
+
+<footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section social">
+        <h3>SOSYAL MEDYA</h3>
+        <ul class="social-icons">
+          <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+          <li><a href="#"><i class="fa-brands fa-youtube"></i></a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section info">
+        <h4>TUĞÇE VETERİNER KLİNİĞİ</h4>
+        <p>Adres: Akmaz Sok. No:45T Büyükçekmece / İstanbul</p>
+        <p>Tel: +90 123 456 7890</p>
+        <p>E-posta: tugcevet@gmail.com</p>
+        <p>Web: www.tugceveterinerklinik.com</p>
+      </div>
+  
+      <div class="footer-section hours">
+        <h4>Çalışma Saatleri</h4>
+        <p>Pazartesi - Cuma</p>
+        <p>09:00 - 18:00</p>
+      </div>
+    </div>
+  
+    <div class="footer-links">
+      <a href="#">Çerezler ve Gizlilik</a> |
+      <a href="#">Kullanım Şartları</a> |
+      <a href="#">KVKK</a>
+    </div>
+  
+    <div class="footer-bottom">
+      <p>© 2025 Tuğçe Veteriner Kliniği. Tüm Hakları Saklıdır.</p>
+      <p>Web sitemizde çerez kullanılmaktadır. Devam ederek bunu kabul etmiş sayılırsınız.</p>
+    </div>
+  
+  
+     
+  </footer>
+
+</html>
